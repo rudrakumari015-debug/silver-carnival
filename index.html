@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jungle Run Ultimate</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="game-container">
+
+    <div id="loading">Loading Jungle Run...</div>
+
+    <div id="hud">
+        <div class="hud-item">SCORE: <span id="score">0</span></div>
+        <div class="hud-item">COINS: <span id="coins">0</span></div>
+        <button id="pauseBtn">Ⅱ PAUSE</button>
+    </div>
+
+    <div id="menu" class="screen">
+        <h1>JUNGLE RUN</h1>
+        <p>Run • Jump • Slide • Collect Coins</p>
+        <button id="startBtn">START GAME</button>
+        <button id="settingsBtn">SETTINGS</button>
+    </div>
+
+    <div id="pauseMenu" class="screen hidden">
+        <h1>PAUSED</h1>
+        <button id="resumeBtn">RESUME</button>
+        <button id="restartBtn">RESTART</button>
+        <button id="quitBtn">QUIT GAME</button>
+    </div>
+
+    <div id="settingsMenu" class="screen hidden">
+        <h1>SETTINGS</h1>
+
+        <label for="quality">Graphics Quality</label>
+        <select id="quality">
+            <option value="low">Low</option>
+            <option value="medium" selected>Medium</option>
+            <option value="high">High</option>
+        </select>
+
+        <label class="sound-label">
+            <input type="checkbox" id="soundToggle" checked>
+            Sound ON
+        </label>
+
+        <buptton id="backBtn">BACK</button>
+    </div>
+
+    <div id="gameOver" class="screen hidden">
+        <h1>GAME OVER</h1>
+        <p>Your Score: <span id="finalScore">0</span></p>
+        <button id="playAgainBtn">PLAY AGAIN</button>
+        <button id="homeBtn">HOME</button>
+    </div>
+
+</div>
+
+<script type="module" src="game.js"></script>
+</body>
+</html>
